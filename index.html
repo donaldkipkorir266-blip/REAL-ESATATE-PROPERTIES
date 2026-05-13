@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshua Properties | Premium & Genuine Land in Nairobi</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Joshua Properties helps clients buy and sell genuine land and properties within Nairobi, Kitengela, Ruiru, and Syokimau. Trusted, transparent, and scam-free real estate deals.">
+    <meta name="keywords" content="Land for sale in Nairobi, Genuine plots in Nairobi, Nairobi real estate, Affordable land Kenya, Property for sale Nairobi, Genuine title deeds Kenya, Buy land Nairobi, Trusted property agents Nairobi">
+    <meta name="author" content="Joshua Properties">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Tags for Social Media -->
+    <meta property="og:title" content="Joshua Properties | Premium Real Estate in Nairobi">
+    <meta property="og:description" content="Find Genuine Land & Property Deals in Nairobi Without Fear of Scams. Book a free site visit today.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://joshuaproperties.co.ke">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Favicon Placeholder -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏢</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0F172A',    // Deep Royal Blue
+                        accent: '#F59E0B',     // Gold Accent
+                        'accent-hover': '#D97706',
+                        lightbg: '#F8FAFC',    // Soft Gray
+                        darktext: '#1E293B',
+                        lighttext: '#64748B'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'glass': '0 8px 32px 0 rgba(15, 23, 42, 0.1)',
+                        'glow': '0 0 20px rgba(245, 158, 11, 0.4)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom CSS & Animations */
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            background-color: #F8FAFC;
+        }
+
+        h1, h2, h3, h4, h5, h6, .font-heading {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Glassmorphism utility */
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #F8FAFC; }
+        ::-webkit-scrollbar-thumb { background: #0F172A; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #F59E0B; }
+
+        /* Loader */
+        #loader {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: #0F172A; z-index: 9999;
+            display: flex; justify-content: center; align-items: center;
+            transition: opacity 0.5s ease;
+        }
+        .spinner {
+            width: 50px; height: 50px;
+            border: 5px solid rgba(245, 158, 11, 0.2);
+            border-top-color: #F59E0B; border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        /* Scroll Progress */
+        #scroll-progress {
+            position: fixed; top: 0; left: 0; height: 4px;
+            background: linear-gradient(to right, #F59E0B, #D97706);
+            z-index: 10000; width: 0%; transition: width 0.1s;
+        }
+
+        /* Animations */
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        @keyframes pulse-soft {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .floating { animation: float 6s ease-in-out infinite; }
+        .pulse-whatsapp { animation: pulse-soft 2s infinite; }
+
+        /* Scroll Reveal Classes */
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .reveal-left { opacity: 0; transform: translateX(-50px); transition: all 0.8s ease-out; }
+        .reveal-left.active { opacity: 1; transform: translateX(0); }
+        .reveal-right { opacity: 0; transform: translateX(50px); transition: all 0.8s ease-out; }
+        .reveal-right.active { opacity: 1; transform: translateX(0); }
+
+        /* Property Card Hover */
+        .property-card { transition: all 0.3s ease; }
+        .property-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1); }
+        .property-card img { transition: transform 0.5s ease; }
+        .property-card:hover img { transform: scale(1.05); }
+
+        /* Fake Notification popup */
+        #live-notification {
+            position: fixed; bottom: -100px; left: 20px; z-index: 999;
+            transition: bottom 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        #live-notification.show { bottom: 20px; }
+        
+        /* Mobile menu transition */
+        #mobile-menu { transition: max-height 0.3s ease-in-out; max-height: 0; overflow: hidden; }
+        #mobile-menu.open { max-height: 400px; }
+    </style>
+</head>
+<body class="text-darktext antialiased">
+
+    <!-- Preloader -->
+    <div id="loader">
+        <div class="text-center">
+            <div class="spinner mx-auto mb-4"></div>
+            <h2 class="font-heading text-white text-xl tracking-widest uppercase">Joshua Properties</h2>
+            <p class="text-accent text-sm mt-2">Securing Your Future...</p>
+        </div>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <div class="w-10 h-10 bg-accent rounded-lg flex items-center justify-center text-primary group-hover:bg-white transition-colors duration-300 shadow-glow">
+                        <i class="ph ph-buildings text-2xl font-bold"></i>
+                    </div>
+                    <span class="font-heading font-bold text-xl md:text-2xl text-white transition-colors duration-300" id="nav-logo-text">
+                        Joshua Properties
+                    </span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-white/90 hover:text-accent font-medium transition">Home</a>
+                    <a href="#about" class="nav-link text-white/90 hover:text-accent font-medium transition">About Us</a>
+                    <a href="#properties" class="nav-link text-white/90 hover:text-accent font-medium transition">Properties</a>
+                    <a href="#testimonials" class="nav-link text-white/90 hover:text-accent font-medium transition">Testimonials</a>
+                    <a href="https://wa.me/254794571437?text=Hello%20Joshua%20Properties,%20I%20would%20like%20to%20book%20a%20site%20visit." target="_blank" 
+                       class="bg-accent hover:bg-accent-hover text-white px-6 py-2.5 rounded-full font-semibold transition-all duration-300 shadow-lg hover:shadow-accent/50 flex items-center gap-2 transform hover:-translate-y-1">
+                        <i class="ph-fill ph-calendar-check"></i> Book Site Visit
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-accent focus:outline-none">
+                        <i class="ph ph-list text-3xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="md:hidden glass-dark mt-4 mx-4 rounded-xl shadow-glass border border-white/10">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col">
+                <a href="#home" class="mobile-link text-white block px-3 py-2 rounded-md font-medium hover:bg-white/10">Home</a>
+                <a href="#about" class="mobile-link text-white block px-3 py-2 rounded-md font-medium hover:bg-white/10">About Us</a>
+                <a href="#properties" class="mobile-link text-white block px-3 py-2 rounded-md font-medium hover:bg-white/10">Properties</a>
+                <a href="#faq" class="mobile-link text-white block px-3 py-2 rounded-md font-medium hover:bg-white/10">FAQs</a>
+                <a href="https://wa.me/254794571437?text=Hello%20Joshua%20Properties,%20I%20am%20interested%20in%20your%20property%20listings." target="_blank" 
+                   class="bg-accent text-white mt-4 block text-center px-3 py-3 rounded-lg font-semibold flex justify-center items-center gap-2">
+                    <i class="ph-fill ph-whatsapp-logo text-xl"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Nairobi Real Estate" class="w-full h-full object-cover object-center" />
+            <div class="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/80 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-3xl reveal-left">
+                <span class="inline-block py-1 px-3 rounded-full bg-accent/20 text-accent border border-accent/30 text-sm font-semibold mb-6 tracking-wide backdrop-blur-sm">
+                    <i class="ph-fill ph-shield-check mr-1"></i> Nairobi's Most Trusted Real Estate
+                </span>
+                <h1 class="font-heading text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6">
+                    Find Genuine Land Deals in Nairobi <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-yellow-200">Without Fear</span>.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl leading-relaxed">
+                    Stop gambling with your hard-earned money. We help you acquire verified title deeds and premium properties in fast-growing areas with 100% transparency.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/254794571437?text=Hello,%20I%20want%20to%20book%20a%20free%20site%20visit." target="_blank" 
+                       class="bg-accent hover:bg-accent-hover text-white px-8 py-4 rounded-lg font-bold text-lg text-center transition-all duration-300 shadow-glow flex items-center justify-center gap-2 transform hover:-translate-y-1">
+                        Book Free Site Visit <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                    <a href="#properties" 
+                       class="glass text-white px-8 py-4 rounded-lg font-bold text-lg text-center hover:bg-white hover:text-primary transition-all duration-300 flex items-center justify-center gap-2">
+                        View Properties
+                    </a>
+                </div>
+                
+                <div class="mt-10 flex items-center gap-4 text-sm text-gray-300">
+                    <div class="flex -space-x-3">
+                        <img class="w-10 h-10 rounded-full border-2 border-primary" src="https://i.pravatar.cc/100?img=33" alt="Client">
+                        <img class="w-10 h-10 rounded-full border-2 border-primary" src="https://i.pravatar.cc/100?img=12" alt="Client">
+                        <img class="w-10 h-10 rounded-full border-2 border-primary" src="https://i.pravatar.cc/100?img=47" alt="Client">
+                        <div class="w-10 h-10 rounded-full border-2 border-primary bg-gray-700 flex items-center justify-center text-xs">+2k</div>
+                    </div>
+                    <p>Trusted by over <strong class="text-white">2,000+</strong> happy land owners.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 floating text-white/50 text-center z-10 hidden md:block">
+            <p class="text-xs uppercase tracking-widest mb-2 font-medium">Scroll Down</p>
+            <i class="ph ph-caret-double-down text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Trust Badges Section -->
+    <div class="relative z-20 -mt-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="glass bg-white/90 rounded-2xl shadow-xl p-6 md:p-10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center reveal border-t-4 border-accent">
+            <div class="flex flex-col items-center">
+                <div class="w-14 h-14 bg-blue-50 text-primary rounded-full flex items-center justify-center mb-3">
+                    <i class="ph-fill ph-certificate text-3xl"></i>
+                </div>
+                <h4 class="font-heading font-bold text-darktext">Genuine Title Deeds</h4>
+                <p class="text-xs text-lighttext mt-1">Ready within 30 days</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="w-14 h-14 bg-green-50 text-green-600 rounded-full flex items-center justify-center mb-3">
+                    <i class="ph-fill ph-magnifying-glass text-3xl"></i>
+                </div>
+                <h4 class="font-heading font-bold text-darktext">100% Verified</h4>
+                <p class="text-xs text-lighttext mt-1">Due diligence guaranteed</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="w-14 h-14 bg-yellow-50 text-accent rounded-full flex items-center justify-center mb-3">
+                    <i class="ph-fill ph-jeep text-3xl"></i>
+                </div>
+                <h4 class="font-heading font-bold text-darktext">Free Site Visits</h4>
+                <p class="text-xs text-lighttext mt-1">Transport provided</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="w-14 h-14 bg-purple-50 text-purple-600 rounded-full flex items-center justify-center mb-3">
+                    <i class="ph-fill ph-handshake text-3xl"></i>
+                </div>
+                <h4 class="font-heading font-bold text-darktext">Transparent Process</h4>
+                <p class="text-xs text-lighttext mt-1">No hidden legal fees</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 md:py-28 overflow-hidden bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                
+                <div class="lg:w-1/2 relative reveal-left">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-accent/20 rounded-full blur-xl"></div>
+                    <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-primary/10 rounded-full blur-xl"></div>
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Professional Real Estate Agent" class="rounded-2xl shadow-2xl relative z-10 w-full object-cover h-[500px]">
+                    
+                    <!-- Floating Experience Badge -->
+                    <div class="absolute top-10 -right-8 glass bg-white/90 p-4 rounded-xl shadow-xl z-20 hidden md:flex items-center gap-4 floating">
+                        <div class="bg-accent text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl">10+</div>
+                        <div>
+                            <p class="font-heading font-bold text-sm text-darktext leading-none">Years of</p>
+                            <p class="text-xs text-lighttext">Trusted Experience</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2 reveal-right">
+                    <h5 class="text-accent font-bold uppercase tracking-wider text-sm mb-2">About Joshua Properties</h5>
+                    <h2 class="font-heading text-3xl md:text-5xl font-bold text-primary mb-6">Your Shield Against Real Estate Scams.</h2>
+                    <p class="text-lighttext mb-6 text-lg leading-relaxed">
+                        At Joshua Properties, we understand the fear and uncertainty that comes with buying land in Nairobi. Our mission is to restore trust in the real estate sector by offering <strong class="text-darktext">100% genuine, verified, and affordable</strong> property opportunities.
+                    </p>
+                    <p class="text-lighttext mb-8 leading-relaxed">
+                        Whether you are looking for a residential plot in Kitengela to build your family home, or a commercial space in Ruiru for investment, we guide you safely through the entire legal and transfer process.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <i class="ph-fill ph-check-circle text-accent text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-darktext">Rigorous Verification</h4>
+                                <p class="text-sm text-lighttext">We do search on all titles.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="ph-fill ph-check-circle text-accent text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-darktext">Client-First Support</h4>
+                                <p class="text-sm text-lighttext">Dedicated agents for you.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/254794571437?text=Hello,%20I%20want%20to%20learn%20more%20about%20your%20company%20and%20genuine%20properties." target="_blank" class="inline-flex items-center gap-2 bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-lg font-semibold transition-colors duration-300">
+                        Speak to an Expert <i class="ph-bold ph-arrow-up-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section id="properties" class="py-20 bg-lightbg relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h5 class="text-accent font-bold uppercase tracking-wider text-sm mb-2">Exclusive Deals</h5>
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-primary mb-4">Premium Value Properties</h2>
+                <p class="text-lighttext">Browse our carefully curated selection of genuine, prime locations ready for immediate settlement and development.</p>
+            </div>
+
+            <!-- Property Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Property 1 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 reveal">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Land in Kitengela" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Hot Deal</div>
+                        <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <p class="text-white font-bold text-xl">Ksh 1.2M <span class="text-sm font-normal text-gray-300">/ 50x100 Plot</span></p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-lighttext text-sm mb-2">
+                            <i class="ph-fill ph-map-pin text-accent mr-1"></i> Kitengela Milimani
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-darktext mb-3">Prime Residential Plots</h3>
+                        <p class="text-lighttext text-sm mb-4 line-clamp-2">Ideal for a family home. Touches the main graded road, electricity and piped water available on site. Ready title deeds.</p>
+                        
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4">
+                            <a href="https://wa.me/254794571437?text=Hello,%20I'm%20interested%20in%20the%20Prime%20Residential%20Plots%20in%20Kitengela%20(Ksh%201.2M)." target="_blank" class="text-primary hover:text-accent font-semibold text-sm flex items-center gap-1 transition">
+                                Details <i class="ph-bold ph-arrow-right"></i>
+                            </a>
+                            <a href="https://wa.me/254794571437?text=Book%20site%20visit%20for%20Kitengela%20Milimani%20plots." target="_blank" class="bg-primary/10 text-primary hover:bg-primary hover:text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors duration-300">
+                                Book Visit
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 2 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 reveal delay-100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Land in Syokimau" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Premium</div>
+                        <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <p class="text-white font-bold text-xl">Ksh 3.5M <span class="text-sm font-normal text-gray-300">/ 50x100 Plot</span></p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-lighttext text-sm mb-2">
+                            <i class="ph-fill ph-map-pin text-accent mr-1"></i> Syokimau Katani Road
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-darktext mb-3">Gated Community Estate</h3>
+                        <p class="text-lighttext text-sm mb-4 line-clamp-2">Highly sought-after area. Controlled development. Secure perimeter wall, proximity to SGR and Expressway.</p>
+                        
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4">
+                            <a href="https://wa.me/254794571437?text=Hello,%20I'm%20interested%20in%20the%20Syokimau%20Katani%20Road%20plots%20(Ksh%203.5M)." target="_blank" class="text-primary hover:text-accent font-semibold text-sm flex items-center gap-1 transition">
+                                Details <i class="ph-bold ph-arrow-right"></i>
+                            </a>
+                            <a href="https://wa.me/254794571437?text=Book%20site%20visit%20for%20Syokimau%20Katani%20plots." target="_blank" class="bg-primary/10 text-primary hover:bg-primary hover:text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors duration-300">
+                                Book Visit
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 3 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 reveal delay-200">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1590483736622-3985458066be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Land in Ruiru" class="w-full h-full object-cover">
+                        <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <p class="text-white font-bold text-xl">Ksh 1.8M <span class="text-sm font-normal text-gray-300">/ 40x80 Plot</span></p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-lighttext text-sm mb-2">
+                            <i class="ph-fill ph-map-pin text-accent mr-1"></i> Ruiru Kamakis
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-darktext mb-3">Commercial/Residential Plots</h3>
+                        <p class="text-lighttext text-sm mb-4 line-clamp-2">Fast developing area near Eastern Bypass. Perfect for building apartments or a residential home. High ROI.</p>
+                        
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4">
+                            <a href="https://wa.me/254794571437?text=Hello,%20I'm%20interested%20in%20the%20Ruiru%20Kamakis%20plots%20(Ksh%201.8M)." target="_blank" class="text-primary hover:text-accent font-semibold text-sm flex items-center gap-1 transition">
+                                Details <i class="ph-bold ph-arrow-right"></i>
+                            </a>
+                            <a href="https://wa.me/254794571437?text=Book%20site%20visit%20for%20Ruiru%20Kamakis%20plots." target="_blank" class="bg-primary/10 text-primary hover:bg-primary hover:text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors duration-300">
+                                Book Visit
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 4 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 reveal">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1588669527666-8968fdb6ce31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Land in Ngong" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Scenic Views</div>
+                        <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <p class="text-white font-bold text-xl">Ksh 950K <span class="text-sm font-normal text-gray-300">/ 50x100 Plot</span></p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-lighttext text-sm mb-2">
+                            <i class="ph-fill ph-map-pin text-accent mr-1"></i> Ngong Hills View
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-darktext mb-3">Serene Residential Acres</h3>
+                        <p class="text-lighttext text-sm mb-4 line-clamp-2">Breathtaking views of Ngong hills. Cool climate, fertile soil, ideal for a country home or agriculture. Red soil.</p>
+                        
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4">
+                            <a href="https://wa.me/254794571437?text=Hello,%20I'm%20interested%20in%20the%20Ngong%20Hills%20View%20plots%20(Ksh%20950K)." target="_blank" class="text-primary hover:text-accent font-semibold text-sm flex items-center gap-1 transition">
+                                Details <i class="ph-bold ph-arrow-right"></i>
+                            </a>
+                            <a href="https://wa.me/254794571437?text=Book%20site%20visit%20for%20Ngong%20Hills." target="_blank" class="bg-primary/10 text-primary hover:bg-primary hover:text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors duration-300">
+                                Book Visit
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 5 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 reveal delay-100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1524813686514-a57563d77965?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Land in Joska" class="w-full h-full object-cover">
+                        <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <p class="text-white font-bold text-xl">Ksh 650K <span class="text-sm font-normal text-gray-300">/ 50x100 Plot</span></p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-lighttext text-sm mb-2">
+                            <i class="ph-fill ph-map-pin text-accent mr-1"></i> Joska Kangundo Road
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-darktext mb-3">Affordable Investment Plots</h3>
+                        <p class="text-lighttext text-sm mb-4 line-clamp-2">Very affordable entry point for investors. Rapidly appreciating area. Buy and hold or develop immediately.</p>
+                        
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4">
+                            <a href="https://wa.me/254794571437?text=Hello,%20I'm%20interested%20in%20the%20Joska%20Kangundo%20Road%20plots%20(Ksh%20650K)." target="_blank" class="text-primary hover:text-accent font-semibold text-sm flex items-center gap-1 transition">
+                                Details <i class="ph-bold ph-arrow-right"></i>
+                            </a>
+                            <a href="https://wa.me/254794571437?text=Book%20site%20visit%20for%20Joska." target="_blank" class="bg-primary/10 text-primary hover:bg-primary hover:text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors duration-300">
+                                Book Visit
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 6 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 reveal delay-200">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Land in Ruai" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Few Left</div>
+                        <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <p class="text-white font-bold text-xl">Ksh 1.5M <span class="text-sm font-normal text-gray-300">/ 50x100 Plot</span></p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-lighttext text-sm mb-2">
+                            <i class="ph-fill ph-map-pin text-accent mr-1"></i> Ruai Bypass
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-darktext mb-3">Prime Highway Access</h3>
+                        <p class="text-lighttext text-sm mb-4 line-clamp-2">Just 2km from the bypass. Excellent for commercial warehouses or a residential estate. High demand area.</p>
+                        
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4">
+                            <a href="https://wa.me/254794571437?text=Hello,%20I'm%20interested%20in%20the%20Ruai%20Bypass%20plots%20(Ksh%201.5M)." target="_blank" class="text-primary hover:text-accent font-semibold text-sm flex items-center gap-1 transition">
+                                Details <i class="ph-bold ph-arrow-right"></i>
+                            </a>
+                            <a href="https://wa.me/254794571437?text=Book%20site%20visit%20for%20Ruai." target="_blank" class="bg-primary/10 text-primary hover:bg-primary hover:text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors duration-300">
+                                Book Visit
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-12 reveal">
+                <a href="https://wa.me/254794571437?text=Hello,%20I%20want%20to%20see%20more%20property%20options%20in%20Nairobi." target="_blank" class="inline-flex items-center gap-2 border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-lg font-bold transition-colors duration-300">
+                    Request Full Catalog <i class="ph-bold ph-whatsapp-logo"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mid-Page Urgency CTA -->
+    <section class="py-16 relative overflow-hidden bg-primary">
+        <!-- Abstract Background -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/></pattern></defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center reveal">
+            <div class="inline-block bg-red-600 text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-widest mb-6 animate-pulse">
+                Limited Genuine Plots Available
+            </div>
+            <h2 class="font-heading text-3xl md:text-5xl font-bold text-white mb-6">Don't Miss Out on Nairobi's Fastest Growing Areas.</h2>
+            <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">Property prices in Syokimau, Ruiru, and Kitengela are rising daily. Secure your genuine plot today before prices increase.</p>
+            
+            <a href="https://wa.me/254794571437?text=Hello,%20I%20don't%20want%20to%20miss%20out.%20Please%20arrange%20a%20site%20visit%20for%20me%20this%20week." target="_blank" class="bg-accent hover:bg-accent-hover text-white px-10 py-5 rounded-lg font-bold text-xl transition-all duration-300 shadow-glow inline-flex items-center gap-3 transform hover:scale-105">
+                <i class="ph-fill ph-calendar-plus text-2xl"></i> Book Your Site Visit Today
+            </a>
+            <p class="text-gray-400 text-sm mt-4"><i class="ph-fill ph-lock-key"></i> 100% Free & No Obligation to Buy</p>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-primary">What Are You Looking For?</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                <!-- Cat 1 -->
+                <a href="#" class="group glass bg-lightbg hover:bg-primary border border-gray-100 p-6 rounded-2xl text-center transition-all duration-300 reveal">
+                    <div class="w-16 h-16 mx-auto bg-white group-hover:bg-accent rounded-full flex items-center justify-center shadow-sm mb-4 transition-colors">
+                        <i class="ph ph-house-line text-3xl text-primary group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-darktext group-hover:text-white transition-colors">Residential Land</h3>
+                </a>
+                <!-- Cat 2 -->
+                <a href="#" class="group glass bg-lightbg hover:bg-primary border border-gray-100 p-6 rounded-2xl text-center transition-all duration-300 reveal delay-100">
+                    <div class="w-16 h-16 mx-auto bg-white group-hover:bg-accent rounded-full flex items-center justify-center shadow-sm mb-4 transition-colors">
+                        <i class="ph ph-storefront text-3xl text-primary group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-darktext group-hover:text-white transition-colors">Commercial Plots</h3>
+                </a>
+                <!-- Cat 3 -->
+                <a href="#" class="group glass bg-lightbg hover:bg-primary border border-gray-100 p-6 rounded-2xl text-center transition-all duration-300 reveal delay-200">
+                    <div class="w-16 h-16 mx-auto bg-white group-hover:bg-accent rounded-full flex items-center justify-center shadow-sm mb-4 transition-colors">
+                        <i class="ph ph-chart-line-up text-3xl text-primary group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-darktext group-hover:text-white transition-colors">Investment Property</h3>
+                </a>
+                <!-- Cat 4 -->
+                <a href="#" class="group glass bg-lightbg hover:bg-primary border border-gray-100 p-6 rounded-2xl text-center transition-all duration-300 reveal delay-300">
+                    <div class="w-16 h-16 mx-auto bg-white group-hover:bg-accent rounded-full flex items-center justify-center shadow-sm mb-4 transition-colors">
+                        <i class="ph ph-piggy-bank text-3xl text-primary group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-darktext group-hover:text-white transition-colors">Affordable Plots</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-lightbg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h5 class="text-accent font-bold uppercase tracking-wider text-sm mb-2">Client Success Stories</h5>
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-primary mb-4">Don't Just Take Our Word For It</h2>
+                <p class="text-lighttext">Hear from Kenyans who successfully bought genuine land and secured their title deeds through Joshua Properties.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="glass bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative reveal">
+                    <i class="ph-fill ph-quotes text-5xl text-gray-100 absolute top-4 right-4"></i>
+                    <div class="flex text-accent mb-4">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="text-lighttext mb-6 relative z-10 italic">"I was almost scammed before I met Joshua Properties. They guided me, did the search, and within a month, I had my title deed for my Ruiru plot. Highly professional!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?img=68" alt="Client" class="w-12 h-12 rounded-full border-2 border-accent">
+                        <div>
+                            <h4 class="font-bold text-darktext">David Kamau</h4>
+                            <p class="text-xs text-lighttext">Bought in Ruiru</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="glass bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative reveal delay-100">
+                    <i class="ph-fill ph-quotes text-5xl text-gray-100 absolute top-4 right-4"></i>
+                    <div class="flex text-accent mb-4">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="text-lighttext mb-6 relative z-10 italic">"Living in the diaspora, it's hard to trust agents back home. Joshua Kyalo and his team held zoom calls, showed me the land via video, and the transaction was seamless."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?img=44" alt="Client" class="w-12 h-12 rounded-full border-2 border-accent">
+                        <div>
+                            <h4 class="font-bold text-darktext">Sarah Achieng</h4>
+                            <p class="text-xs text-lighttext">Diaspora Investor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="glass bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative reveal delay-200">
+                    <i class="ph-fill ph-quotes text-5xl text-gray-100 absolute top-4 right-4"></i>
+                    <div class="flex text-accent mb-4">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i>
+                    </div>
+                    <p class="text-lighttext mb-6 relative z-10 italic">"The free site visit to Kitengela was well organized. There was no pressure to buy. I saw the beacons, confirmed the amenities, and decided to invest. Genuine people."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Client" class="w-12 h-12 rounded-full border-2 border-accent">
+                        <div>
+                            <h4 class="font-bold text-darktext">Brian Mutua</h4>
+                            <p class="text-xs text-lighttext">Bought in Kitengela</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-16 bg-primary text-white border-y-4 border-accent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center" id="counter-section">
+                <div class="reveal">
+                    <div class="text-4xl md:text-5xl font-heading font-bold text-accent mb-2"><span class="counter" data-target="1500">0</span>+</div>
+                    <p class="text-gray-300 text-sm md:text-base">Properties Sold</p>
+                </div>
+                <div class="reveal delay-100">
+                    <div class="text-4xl md:text-5xl font-heading font-bold text-accent mb-2"><span class="counter" data-target="2000">0</span>+</div>
+                    <p class="text-gray-300 text-sm md:text-base">Happy Clients</p>
+                </div>
+                <div class="reveal delay-200">
+                    <div class="text-4xl md:text-5xl font-heading font-bold text-accent mb-2"><span class="counter" data-target="100">0</span>%</div>
+                    <p class="text-gray-300 text-sm md:text-base">Genuine Titles</p>
+                </div>
+                <div class="reveal delay-300">
+                    <div class="text-4xl md:text-5xl font-heading font-bold text-accent mb-2"><span class="counter" data-target="10">0</span>+</div>
+                    <p class="text-gray-300 text-sm md:text-base">Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal">
+                <h5 class="text-accent font-bold uppercase tracking-wider text-sm mb-2">Clarity & Transparency</h5>
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-primary">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-4 reveal">
+                <!-- FAQ Item 1 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full px-6 py-4 text-left bg-lightbg hover:bg-gray-100 flex justify-between items-center focus:outline-none transition-colors faq-btn">
+                        <span class="font-bold text-darktext">Are your properties genuine and verified?</span>
+                        <i class="ph-bold ph-caret-down text-accent transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 py-0 bg-white max-h-0 overflow-hidden transition-all duration-300 faq-content">
+                        <p class="py-4 text-lighttext">Absolutely. We conduct rigorous due diligence and official land registry searches on all our properties before listing them. We guarantee clean titles free from encumbrances.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full px-6 py-4 text-left bg-lightbg hover:bg-gray-100 flex justify-between items-center focus:outline-none transition-colors faq-btn">
+                        <span class="font-bold text-darktext">Do you organize site visits?</span>
+                        <i class="ph-bold ph-caret-down text-accent transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 py-0 bg-white max-h-0 overflow-hidden transition-all duration-300 faq-content">
+                        <p class="py-4 text-lighttext">Yes! We offer free, guided site visits to all our properties. We organize transport from our Nairobi office to the site, allowing you to view the land, check amenities, and confirm boundaries before making a decision.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full px-6 py-4 text-left bg-lightbg hover:bg-gray-100 flex justify-between items-center focus:outline-none transition-colors faq-btn">
+                        <span class="font-bold text-darktext">How long does the title deed transfer process take?</span>
+                        <i class="ph-bold ph-caret-down text-accent transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 py-0 bg-white max-h-0 overflow-hidden transition-all duration-300 faq-content">
+                        <p class="py-4 text-lighttext">Upon completion of payment, the title deed transfer process typically takes between 30 to 45 working days. Our legal team handles all the paperwork to ensure a smooth transition.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full px-6 py-4 text-left bg-lightbg hover:bg-gray-100 flex justify-between items-center focus:outline-none transition-colors faq-btn">
+                        <span class="font-bold text-darktext">Do you allow installment payments?</span>
+                        <i class="ph-bold ph-caret-down text-accent transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 py-0 bg-white max-h-0 overflow-hidden transition-all duration-300 faq-content">
+                        <p class="py-4 text-lighttext">Yes, we understand the need for financial flexibility. We offer flexible installment plans usually spanning 3 to 6 months after an initial deposit. Contact us to discuss a plan that works for you.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-8">
+                <p class="text-lighttext mb-4">Still have questions?</p>
+                <a href="https://wa.me/254794571437" target="_blank" class="inline-flex items-center gap-2 text-primary font-bold hover:text-accent transition">
+                    Ask us on WhatsApp <i class="ph-bold ph-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="py-20 bg-lightbg relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col lg:flex-row reveal border border-gray-100">
+                
+                <!-- Contact Form -->
+                <div class="lg:w-1/2 p-8 md:p-12">
+                    <h2 class="font-heading text-3xl font-bold text-primary mb-2">Get in Touch</h2>
+                    <p class="text-lighttext mb-8">Ready to secure your property? Drop us a message or visit our office.</p>
+                    
+                    <form onsubmit="event.preventDefault(); alert('Message sent successfully! A representative will contact you shortly.'); this.reset();" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-darktext mb-2">Full Name</label>
+                                <input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent focus:border-accent outline-none transition bg-lightbg" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-darktext mb-2">Phone Number</label>
+                                <input type="tel" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent focus:border-accent outline-none transition bg-lightbg" placeholder="07xx xxx xxx">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-darktext mb-2">Email Address (Optional)</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent focus:border-accent outline-none transition bg-lightbg" placeholder="john@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-darktext mb-2">Message / Inquiry</label>
+                            <textarea required rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent focus:border-accent outline-none transition bg-lightbg resize-none" placeholder="I am interested in..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg transition-colors duration-300 flex justify-center items-center gap-2">
+                            Send Message <i class="ph-bold ph-paper-plane-right"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info & Map -->
+                <div class="lg:w-1/2 bg-primary text-white p-8 md:p-12 flex flex-col justify-between relative overflow-hidden">
+                    <!-- Decor -->
+                    <div class="absolute -right-10 -bottom-10 opacity-10">
+                        <i class="ph-fill ph-map-pin text-[200px]"></i>
+                    </div>
+                    
+                    <div class="relative z-10 mb-8">
+                        <h3 class="font-heading text-2xl font-bold mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <a href="tel:+254794571437" class="flex items-start gap-4 hover:text-accent transition group">
+                                <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center group-hover:bg-accent transition-colors">
+                                    <i class="ph-fill ph-phone text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-400">Call Us</p>
+                                    <p class="font-bold text-lg">+254 794 571437</p>
+                                </div>
+                            </a>
+                            <a href="https://wa.me/254794571437" target="_blank" class="flex items-start gap-4 hover:text-accent transition group">
+                                <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center group-hover:bg-[#25D366] transition-colors">
+                                    <i class="ph-fill ph-whatsapp-logo text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-400">WhatsApp</p>
+                                    <p class="font-bold text-lg">+254 794 571437</p>
+                                </div>
+                            </a>
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
+                                    <i class="ph-fill ph-map-pin text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-400">Office Location</p>
+                                    <p class="font-bold text-lg">Mfangano Street, Nairobi</p>
+                                    <p class="text-sm text-gray-300">Kenya</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder (Using iframe) -->
+                    <div class="relative z-10 h-48 rounded-xl overflow-hidden border-2 border-white/20">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.277444319409!2d36.81471165!3d-1.2833333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10d65b73e3dd%3A0xc6a80fae6093df97!2sMfangano%20St%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1698240000000!5m2!1sen!2ske" 
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div>
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 bg-accent rounded md flex items-center justify-center text-primary">
+                            <i class="ph-bold ph-buildings text-xl"></i>
+                        </div>
+                        <span class="font-heading font-bold text-xl text-white">Joshua Properties</span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Your trusted partner in acquiring genuine land and prime properties within Nairobi and its environs. We prioritize trust, transparency, and client satisfaction.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 hover:bg-accent flex items-center justify-center text-white transition-colors">
+                            <i class="ph-fill ph-facebook-logo text-xl"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 hover:bg-accent flex items-center justify-center text-white transition-colors">
+                            <i class="ph-fill ph-tiktok-logo text-xl"></i>
+                        </a>
+                        <a href="https://wa.me/254794571437" class="w-10 h-10 rounded-full bg-white/5 hover:bg-[#25D366] flex items-center justify-center text-white transition-colors">
+                            <i class="ph-fill ph-whatsapp-logo text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 font-heading tracking-wide">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-accent transition text-sm flex items-center gap-2"><i class="ph-bold ph-caret-right"></i> Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-accent transition text-sm flex items-center gap-2"><i class="ph-bold ph-caret-right"></i> About Us</a></li>
+                        <li><a href="#properties" class="text-gray-400 hover:text-accent transition text-sm flex items-center gap-2"><i class="ph-bold ph-caret-right"></i> Featured Properties</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-accent transition text-sm flex items-center gap-2"><i class="ph-bold ph-caret-right"></i> Success Stories</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-accent transition text-sm flex items-center gap-2"><i class="ph-bold ph-caret-right"></i> FAQs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Locations -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 font-heading tracking-wide">Prime Locations</h4>
+                    <ul class="space-y-3">
+                        <li><span class="text-gray-400 text-sm flex items-center gap-2"><i class="ph-fill ph-map-pin text-accent"></i> Kitengela</span></li>
+                        <li><span class="text-gray-400 text-sm flex items-center gap-2"><i class="ph-fill ph-map-pin text-accent"></i> Syokimau</span></li>
+                        <li><span class="text-gray-400 text-sm flex items-center gap-2"><i class="ph-fill ph-map-pin text-accent"></i> Ruiru</span></li>
+                        <li><span class="text-gray-400 text-sm flex items-center gap-2"><i class="ph-fill ph-map-pin text-accent"></i> Joska / Kangundo Rd</span></li>
+                        <li><span class="text-gray-400 text-sm flex items-center gap-2"><i class="ph-fill ph-map-pin text-accent"></i> Ngong</span></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 font-heading tracking-wide">Stay Updated</h4>
+                    <p class="text-gray-400 text-sm mb-4">Subscribe to get alerts on new genuine land deals before they sell out.</p>
+                    <form onsubmit="event.preventDefault(); this.innerHTML = '<p class=\'text-accent text-sm font-bold\'>Subscribed successfully!</p>';" class="flex flex-col gap-3">
+                        <input type="email" required placeholder="Email Address" class="bg-white/5 border border-gray-700 text-white px-4 py-2 rounded focus:outline-none focus:border-accent w-full text-sm">
+                        <button type="submit" class="bg-accent hover:bg-accent-hover text-white px-4 py-2 rounded font-bold transition-colors text-sm w-full">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm text-center md:text-left">
+                    &copy; <span id="year"></span> Joshua Properties. All rights reserved.
+                </p>
+                <div class="flex gap-4 text-sm text-gray-500">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/254794571437?text=Hello%20Joshua%20Properties,%20I%20visited%20your%20website%20and%20need%20assistance." target="_blank" 
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-[0_4px_14px_0_rgba(37,211,102,0.39)] hover:bg-[#128C7E] transition-colors pulse-whatsapp"
+       aria-label="Chat on WhatsApp">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="fixed bottom-6 left-6 z-50 bg-primary/80 hover:bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg opacity-0 invisible transition-all duration-300 transform translate-y-4 border border-white/10 backdrop-blur-sm" aria-label="Back to top">
+        <i class="ph-bold ph-arrow-up"></i>
+    </button>
+
+    <!-- Fake Live Notification (Social Proof) -->
+    <div id="live-notification" class="glass bg-white/95 border-l-4 border-accent p-4 rounded-lg shadow-2xl flex items-center gap-4 max-w-sm">
+        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600 shrink-0">
+            <i class="ph-fill ph-bell-ringing text-xl"></i>
+        </div>
+        <div>
+            <p class="text-sm text-darktext font-bold" id="notify-title">New Inquiry!</p>
+            <p class="text-xs text-lighttext" id="notify-desc">Someone just booked a site visit to Syokimau.</p>
+            <p class="text-[10px] text-gray-400 mt-1" id="notify-time">Just now</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set current year
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // Loader
+            setTimeout(() => {
+                const loader = document.getElementById('loader');
+                loader.style.opacity = '0';
+                setTimeout(() => loader.style.display = 'none', 500);
+            }, 1000);
+
+            // Navbar & Scroll Progress & Back to Top
+            const navbar = document.getElementById('navbar');
+            const navLogoText = document.getElementById('nav-logo-text');
+            const scrollProgress = document.getElementById('scroll-progress');
+            const backToTop = document.getElementById('backToTop');
+
+            window.addEventListener('scroll', () => {
+                // Progress Bar
+                const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+                const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = (winScroll / height) * 100;
+                scrollProgress.style.width = scrolled + "%";
+
+                // Navbar styling
+                if (window.scrollY > 50) {
+                    navbar.classList.add('glass-dark', 'shadow-glass');
+                    navbar.classList.remove('bg-transparent', 'py-4');
+                    navbar.classList.add('py-2');
+                    navLogoText.classList.add('text-accent');
+                    navLogoText.classList.remove('text-white');
+                } else {
+                    navbar.classList.remove('glass-dark', 'shadow-glass', 'py-2');
+                    navbar.classList.add('bg-transparent', 'py-4');
+                    navLogoText.classList.remove('text-accent');
+                    navLogoText.classList.add('text-white');
+                }
+
+                // Back to Top visibility
+                if (window.scrollY > 500) {
+                    backToTop.classList.remove('opacity-0', 'invisible', 'translate-y-4');
+                    backToTop.classList.add('opacity-100', 'visible', 'translate-y-0');
+                } else {
+                    backToTop.classList.add('opacity-0', 'invisible', 'translate-y-4');
+                    backToTop.classList.remove('opacity-100', 'visible', 'translate-y-0');
+                }
+            });
+
+            // Back to Top Click
+            backToTop.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Mobile Menu Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('open');
+                if(mobileMenu.classList.contains('open')){
+                    menuIcon.classList.remove('ph-list');
+                    menuIcon.classList.add('ph-x');
+                } else {
+                    menuIcon.classList.remove('ph-x');
+                    menuIcon.classList.add('ph-list');
+                }
+            });
+
+            // Close mobile menu on link click
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.remove('open');
+                    menuIcon.classList.remove('ph-x');
+                    menuIcon.classList.add('ph-list');
+                });
+            });
+
+            // Scroll Reveal Animation (Intersection Observer)
+            const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+            const revealOptions = { threshold: 0.15, rootMargin: "0px 0px -50px 0px" };
+
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target); // Run once
+                    }
+                });
+            }, revealOptions);
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // Statistics Counter Animation
+            const counters = document.querySelectorAll('.counter');
+            let hasCounted = false;
+
+            const counterObserver = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting && !hasCounted) {
+                    hasCounted = true;
+                    counters.forEach(counter => {
+                        const target = +counter.getAttribute('data-target');
+                        const duration = 2000; // ms
+                        const increment = target / (duration / 16); // 60fps
+
+                        let current = 0;
+                        const updateCounter = () => {
+                            current += increment;
+                            if (current < target) {
+                                counter.innerText = Math.ceil(current);
+                                requestAnimationFrame(updateCounter);
+                            } else {
+                                counter.innerText = target;
+                            }
+                        };
+                        updateCounter();
+                    });
+                }
+            }, { threshold: 0.5 });
+
+            const counterSection = document.getElementById('counter-section');
+            if(counterSection) counterObserver.observe(counterSection);
+
+            // FAQ Accordion
+            const faqBtns = document.querySelectorAll('.faq-btn');
+            faqBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    
+                    // Close all others
+                    faqBtns.forEach(otherBtn => {
+                        if (otherBtn !== btn) {
+                            otherBtn.nextElementSibling.style.maxHeight = null;
+                            otherBtn.querySelector('i').style.transform = 'rotate(0deg)';
+                        }
+                    });
+
+                    // Toggle current
+                    if (content.style.maxHeight) {
+                        content.style.maxHeight = null;
+                        icon.style.transform = 'rotate(0deg)';
+                    } else {
+                        content.style.maxHeight = content.scrollHeight + "px";
+                        icon.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+
+            // Fake Live Notifications Logic
+            const notification = document.getElementById('live-notification');
+            const notifyTitle = document.getElementById('notify-title');
+            const notifyDesc = document.getElementById('notify-desc');
+            
+            const messages = [
+                { t: "Site Visit Booked!", d: "Someone just booked a visit to Kitengela." },
+                { t: "WhatsApp Inquiry", d: "New inquiry regarding Ruiru commercial plots." },
+                { t: "Property Sold!", d: "A plot in Syokimau was just secured." },
+                { t: "New Lead", d: "Someone requested the full property catalog." }
+            ];
+
+            function showRandomNotification() {
+                // Pick random message
+                const msg = messages[Math.floor(Math.random() * messages.length)];
+                notifyTitle.innerText = msg.t;
+                notifyDesc.innerText = msg.d;
+                
+                // Show
+                notification.classList.add('show');
+                
+                // Hide after 4 seconds
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                }, 4000);
+            }
+
+            // Initial delay, then repeat every 25 seconds
+            setTimeout(() => {
+                showRandomNotification();
+                setInterval(showRandomNotification, 25000);
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
